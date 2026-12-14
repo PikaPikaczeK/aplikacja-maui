@@ -1,0 +1,43 @@
+
+name: Build MAUI iOS IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-ios:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Install MAUI workload
+        run: dotnet workload install maui
+
+      - name: Restore project
+        run: dotnet restore MyApp.csproj
+
+      - name: Build unsigned iOS IPA
+        run: |
+          dotnet publish MyApp.csproj \
+            -f net10.0-ios \
+            -c Release \
+            -r ios-arm64 \
+            -p:EnableCodeSigning=false
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: MyApp-iOS-IPA
+          path: '**/bin/Release/net10.0-ios/ios-arm64/publish/*.ipa'
+          if-no-files-found: error
+          retention-days: 14
