@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\matura_z1.DESKTOP-N20HSH7\\Desktop\\Kacper Sepczuk Sprawdzian\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{294A5A45-42FA-428C-88EF-0E57755250A3}|Kacper Sepczuk Sprawdzian\\Kacper Sepczuk Sprawdzian.csproj|c:\\users\\matura_z1.desktop-n20hsh7\\desktop\\kacper sepczuk sprawdzian\\kacper sepczuk sprawdzian\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{294A5A45-42FA-428C-88EF-0E57755250A3}|Kacper Sepczuk Sprawdzian\\Kacper Sepczuk Sprawdzian.csproj|solutionrelative:kacper sepczuk sprawdzian\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294A5A45-42FA-428C-88EF-0E57755250A3}|Kacper Sepczuk Sprawdzian\\Kacper Sepczuk Sprawdzian.csproj|c:\\users\\matura_z1.desktop-n20hsh7\\desktop\\kacper sepczuk sprawdzian\\kacper sepczuk sprawdzian\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{294A5A45-42FA-428C-88EF-0E57755250A3}|Kacper Sepczuk Sprawdzian\\Kacper Sepczuk Sprawdzian.csproj|solutionrelative:kacper sepczuk sprawdzian\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294A5A45-42FA-428C-88EF-0E57755250A3}|Kacper Sepczuk Sprawdzian\\Kacper Sepczuk Sprawdzian.csproj|c:\\users\\matura_z1.desktop-n20hsh7\\desktop\\kacper sepczuk sprawdzian\\kacper sepczuk sprawdzian\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294A5A45-42FA-428C-88EF-0E57755250A3}|Kacper Sepczuk Sprawdzian\\Kacper Sepczuk Sprawdzian.csproj|solutionrelative:kacper sepczuk sprawdzian\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\matura_z1.DESKTOP-N20HSH7\\Desktop\\Kacper Sepczuk Sprawdzian\\Kacper Sepczuk Sprawdzian\\App.xaml",
+              "RelativeDocumentMoniker": "Kacper Sepczuk Sprawdzian\\App.xaml",
+              "ToolTip": "C:\\Users\\matura_z1.DESKTOP-N20HSH7\\Desktop\\Kacper Sepczuk Sprawdzian\\Kacper Sepczuk Sprawdzian\\App.xaml",
+              "RelativeToolTip": "Kacper Sepczuk Sprawdzian\\App.xaml",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAIwOQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-14T12:02:06.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\matura_z1.DESKTOP-N20HSH7\\Desktop\\Kacper Sepczuk Sprawdzian\\Kacper Sepczuk Sprawdzian\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Kacper Sepczuk Sprawdzian\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\matura_z1.DESKTOP-N20HSH7\\Desktop\\Kacper Sepczuk Sprawdzian\\Kacper Sepczuk Sprawdzian\\MainPage.xaml.cs",
+              "RelativeToolTip": "Kacper Sepczuk Sprawdzian\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T11:39:53.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\matura_z1.DESKTOP-N20HSH7\\Desktop\\Kacper Sepczuk Sprawdzian\\Kacper Sepczuk Sprawdzian\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Kacper Sepczuk Sprawdzian\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\matura_z1.DESKTOP-N20HSH7\\Desktop\\Kacper Sepczuk Sprawdzian\\Kacper Sepczuk Sprawdzian\\MainPage.xaml",
+              "RelativeToolTip": "Kacper Sepczuk Sprawdzian\\MainPage.xaml",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAQwJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-14T11:34:48.373Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

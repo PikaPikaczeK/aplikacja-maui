@@ -1,0 +1,181 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Kacper_Sepczuk_Sprawdzian.MainPage"
+             BackgroundColor="#080D18">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="22"
+                             Spacing="18">
+
+            <!-- NAGŁÓWEK -->
+
+            <Label Text="Moje wydatki"
+                   FontAttributes="Bold"
+                   FontSize="50"
+                   TextColor="#00F5D4"
+                   Margin="0,25,0,15"/>
+
+
+            <!-- KARTA SUMY -->
+
+            <Border BackgroundColor="#111C2E"
+                    Stroke="#26364D"
+                    StrokeThickness="1"
+                    Padding="22"
+                    StrokeShape="RoundRectangle 25">
+
+                <VerticalStackLayout Spacing="14">
+
+                    <Label Text="Suma wydatków"
+                           FontSize="17"
+                           TextColor="#94A3B8"
+                           FontAttributes="Bold"/>
+
+                    <Label Text="0,00 zł"
+                           x:Name="liczbaPozycji"
+                           TextColor="#00F5D4"
+                           FontSize="40"
+                           FontAttributes="Bold"/>
+
+                    <BoxView HeightRequest="1"
+                             Color="#26364D"/>
+
+                    <Label Text="Liczba wydatków: 0"
+                           x:Name="liczbaWydatkow"
+                           TextColor="#94A3B8"
+                           FontSize="14"/>
+
+                </VerticalStackLayout>
+
+            </Border>
+
+
+            <!-- NAZWA WYDATKU -->
+
+            <VerticalStackLayout Spacing="8">
+
+                <Label Text="Nazwa wydatku"
+                       TextColor="#F8FAFC"
+                       FontSize="16"
+                       FontAttributes="Bold"/>
+
+                <Border BackgroundColor="#111C2E"
+                        Stroke="#26364D"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 16"
+                        Padding="10,0">
+
+                    <Entry x:Name="nazwaWydatku"
+                           BackgroundColor="Transparent"
+                           TextColor="#FFFFFF"
+                           PlaceholderColor="#64748B"
+                           FontSize="16"
+                           HeightRequest="55"/>
+
+                </Border>
+
+            </VerticalStackLayout>
+
+
+            <!-- KWOTA -->
+
+            <VerticalStackLayout Spacing="8">
+
+                <Label Text="Kwota (zł)"
+                       TextColor="#F8FAFC"
+                       FontSize="16"
+                       FontAttributes="Bold"/>
+
+                <Border BackgroundColor="#111C2E"
+                        Stroke="#26364D"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 16"
+                        Padding="10,0">
+
+                    <Entry x:Name="kwotaWydatku"
+                           Keyboard="Numeric"
+                           BackgroundColor="Transparent"
+                           TextColor="#00F5D4"
+                           PlaceholderColor="#64748B"
+                           FontSize="16"
+                           HeightRequest="55"/>
+
+                </Border>
+
+            </VerticalStackLayout>
+
+
+            <!-- KATEGORIA -->
+
+            <VerticalStackLayout Spacing="8">
+
+                <Label Text="Kategoria"
+                       TextColor="#F8FAFC"
+                       FontSize="16"
+                       FontAttributes="Bold"/>
+
+                <Border BackgroundColor="#111C2E"
+                        Stroke="#26364D"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 16"
+                        Padding="10,0">
+
+                    <Picker x:Name="kategoriaWydatku"
+                            SelectedIndex="0"
+                            BackgroundColor="Transparent"
+                            TextColor="#FFFFFF"
+                            TitleColor="#64748B"
+                            FontSize="16"
+                            HeightRequest="55">
+
+                        <Picker.Items>
+                            <x:String>Jedzenie</x:String>
+                            <x:String>Transport</x:String>
+                            <x:String>Rozrywka</x:String>
+                            <x:String>Inne</x:String>
+                        </Picker.Items>
+
+                    </Picker>
+
+                </Border>
+
+            </VerticalStackLayout>
+
+
+            <!-- DODAWANIE -->
+
+            <Button Text="+ Dodaj wydatek"
+                    Clicked="dodajWydatek"
+                    BackgroundColor="#00F5D4"
+                    TextColor="#080D18"
+                    FontSize="17"
+                    FontAttributes="Bold"
+                    CornerRadius="17"
+                    HeightRequest="60"
+                    Margin="0,8,0,5"/>
+
+
+            <!-- LISTA WYDATKÓW -->
+
+            <VerticalStackLayout x:Name="listaPozycji"
+                                 Spacing="12"
+                                 Padding="0,5"/>
+
+
+            <!-- CZYSZCZENIE -->
+
+            <Button Text="Wyczyść wszystko"
+                    Clicked="usunWszystko"
+                    BackgroundColor="#351B2A"
+                    TextColor="#FF6685"
+                    FontSize="16"
+                    FontAttributes="Bold"
+                    CornerRadius="17"
+                    HeightRequest="58"
+                    Margin="0,10,0,25"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
