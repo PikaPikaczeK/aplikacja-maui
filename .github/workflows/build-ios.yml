@@ -1,5 +1,5 @@
 
-name: Build MAUI iOS IPA
+name: Kacper Sepczuk Sprawdzian - iOS
 
 on:
   workflow_dispatch:
@@ -8,36 +8,39 @@ on:
       - main
 
 jobs:
-  build-ios:
+  build:
     runs-on: macos-latest
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Setup .NET
-        uses: actions/setup-dotnet@v4
+      - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '10.0.x'
 
-      - name: Install MAUI workload
+      - name: Install MAUI
         run: dotnet workload install maui
 
-      - name: Restore project
-        run: dotnet restore MyApp.csproj
-
-      - name: Build unsigned iOS IPA
+      - name: Restore
         run: |
-          dotnet publish MyApp.csproj \
+          dotnet restore "Kacper Sepczuk Sprawdzian.csproj"
+
+      - name: Build iOS
+        run: |
+          dotnet publish "Kacper Sepczuk Sprawdzian.csproj" \
             -f net10.0-ios \
             -c Release \
             -r ios-arm64 \
             -p:EnableCodeSigning=false
 
-      - name: Upload IPA
+      - name: Find build
+        run: |
+          find . -name "*.ipa" -o -name "*.app"
+
+      - name: Upload build
         uses: actions/upload-artifact@v4
         with:
-          name: MyApp-iOS-IPA
-          path: '**/bin/Release/net10.0-ios/ios-arm64/publish/*.ipa'
+          name: Kacper-Sepczuk-Sprawdzian-iOS
+          path: '**/bin/Release/net10.0-ios/ios-arm64/publish/**'
           if-no-files-found: error
           retention-days: 14
